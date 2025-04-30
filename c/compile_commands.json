@@ -1,0 +1,46 @@
+[
+  {
+    "arguments": [
+      "/usr/bin/gcc",
+      "-c",
+      "-O0",
+      "-std=c99",
+      "-Wcast-qual",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-Wpedantic",
+      "-Wshadow",
+      "-Wconversion",
+      "-Wsign-conversion",
+      "-o",
+      "mutability",
+      "mutability.c"
+    ],
+    "directory": "/home/ott/Documents/code/personal/language-comparisons/c",
+    "file": "/home/ott/Documents/code/personal/language-comparisons/c/mutability.c",
+    "output": "/home/ott/Documents/code/personal/language-comparisons/c/mutability"
+  },
+  {
+    "arguments": [
+      "/usr/bin/gcc",
+      "-c",
+      "-O0",
+      "-std=c99",
+      "-Wcast-qual",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-Wpedantic",
+      "-Wshadow",
+      "-Wconversion",
+      "-Wsign-conversion",
+      "-o",
+      "ownership",
+      "ownership.c"
+    ],
+    "directory": "/home/ott/Documents/code/personal/language-comparisons/c",
+    "file": "/home/ott/Documents/code/personal/language-comparisons/c/ownership.c",
+    "output": "/home/ott/Documents/code/personal/language-comparisons/c/ownership"
+  }
+]
