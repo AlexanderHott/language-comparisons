@@ -1,0 +1,28 @@
+async fn main() -> !any {
+    let router = Router::builer()
+        .get("/", fn(req /*: &mut Request */, res /*: &mut Response */) {
+            res
+                .status(200)
+                .json({
+                    "hello": req.params().get("q") ?? "world"
+                })
+        });
+    
+    Server::builder().listen("0.0.0.0::8080").router(router).serve_forever()!;
+}
+
+// for application code, ? and ! are useful syntax shortcuts for early returning and nullish co...whatever
+// ? work by changing the value in the variable
+// let x = maybe_get_thing()?.some_field?.do_something()?.min();
+//     ^ Option<T>
+// let x = could_fail()
+            .context("it failed")?
+            .maybe_doesnt_work()
+            .context("ya it didn't work")?
+            .thing
+            .another()
+            .context("nope, didnt work")?;
+
+// ! works by early returning with either the existing error or None
+// let x = maybe_get_thing()!.some_field!.do_something()!.min();
+//     ^ T

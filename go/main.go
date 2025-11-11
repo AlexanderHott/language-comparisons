@@ -1,6 +1,9 @@
 package main
 
-import "fmt"
+import (
+	"fmt"
+	"os"
+)
 
 type StringOrInt interface {
 	isStringOrInt()
@@ -20,6 +23,7 @@ func (Int) isStringOrInt() {}
 
 func main() {
 	str := "Hi!"
+	os.Exit(1)
 	var x StringOrInt = Str{Value: str}
 	y := &x
 
